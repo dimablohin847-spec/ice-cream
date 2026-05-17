@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: rgb(79, 129, 236);
+    color: antiquewhite;
+}
+
+header {
+    background-color: cornflowerblue;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    height: 60px;
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    max-width: 200px;
+    border: 2px solid #f5de0f;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    color: black;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.detail-card {
+    max-width: 600px;
+    border: 2px solid #eed70c;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    color: black;
+}
+
+.detail-card img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    background-color:chocolate;
+    color:black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px ;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(37, 155, 223);
+}
+
+section h2{
+    color:cornflowerblue;
+    margin-bottom: 10px;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(41, 129, 211);
+    color: #eedf0c;
+    margin-top: 20px;
+}
